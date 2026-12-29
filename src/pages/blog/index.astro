@@ -1,0 +1,20 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+---
+
+<MainLayout title="Blog">
+  <article class="max-w-4xl mx-auto px-4 py-8">
+    <h1 class="text-4xl font-bold mb-6 text-primary">Our Blog</h1>
+    <div class="prose max-w-none">
+      <article class="mb-8 border-b pb-4">
+        <h2 class="text-2xl font-bold mb-2">
+          <a href="/blog/hello-world" class="hover:text-primary transition">Hello World!</a>
+        </h2>
+        <p class="text-gray-600 mb-2">April 2, 2026</p>
+        <div class="prose max-w-none">
+          <p>Welcome to your new Astro-powered blog! This is a sample post to get you started.</p>
+        </div>
+      </article>
+    </div>
+  </article>
+</MainLayout>
